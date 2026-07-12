@@ -45,7 +45,7 @@ verseOne = \lyricmode {
   \set stanza = "Pripjev: "
   Ti sna -- gu da -- ješ na pu -- tu tom,
   Ti vo -- diš nas u - O -- čev dom!
-  Ti vo -- diš nas u O -- čev dom!
+  Ti vo -- diš nas u - O -- čev dom!
 }
 
 % Druga strofa
