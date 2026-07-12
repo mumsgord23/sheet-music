@@ -35,10 +35,10 @@ soprano = \relative c' {
 }
 
 harmonies = \chordmode {
-  a1 | a | e:7 | a |
-  a1 | a | e:7 | a |
-  a1 | a | e:7 | a |
-  a1 | a | e:7 | a |
+  a1 | a | a | e:7 |
+  e:7 | e:7 | e:7 | a |
+  a1 | a | a | e:7 |
+  e:7 | e:7 | e:7 | a |
   % Refren
   a2 d | a1 | e:7 | a | 
   a2 d | a1 | e:7 | a | 
